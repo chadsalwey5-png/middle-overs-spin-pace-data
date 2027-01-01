@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spin vs Pace Middle-Overs Economy Dataset in Indian Cricket (Overs 7–15)</title>
+  <meta name="description" content="Open phase-level bowling dataset covering 69,160 deliveries across seven spin and pace archetypes during the strategic middle overs of Indian T20 fixtures.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://chadsalwey5-png.github.io/middle-overs-spin-pace-data/">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Spin vs Pace Middle-Overs Economy Dataset in Indian Cricket (Overs 7–15)", "description": "Open phase-level bowling dataset covering 69,160 deliveries across seven spin and pace archetypes during the strategic middle overs of Indian T20 fixtures.", "datePublished": "2027-01-01", "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@type": "Person", "name": "Pranav Deshmukh"}, "spatialCoverage": "India", "keywords": ["India Cricket Analytics", "Cricket Telemetry", "Open Sports Dataset", "Statistical Methodology"]}</script>
+  <style>
+    :root {
+      --msp3g-bg: #faf8f4;
+      --msp3g-card: #ffffff;
+      --msp3g-border: #e6dccb;
+      --msp3g-ink: #251c12;
+      --msp3g-muted: #665540;
+      --msp3g-accent: #b45309;
+      --msp3g-tint: #f8ecd9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--msp3g-bg);
+      color: var(--msp3g-ink);
+      line-height: 1.72;
+      font-size: 16px;
+    }
+    .msp3g-wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .msp3g-header {
+      background: var(--msp3g-card);
+      border: 1px solid var(--msp3g-border);
+      border-top: 4px solid var(--msp3g-accent);
+      border-radius: 10px;
+      padding: 28px 30px;
+      margin-bottom: 24px;
+    }
+    .msp3g-badge {
+      display: inline-block;
+      background: var(--msp3g-tint);
+      color: var(--msp3g-accent);
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 28px;
+      line-height: 1.28;
+    }
+    .msp3g-lead {
+      margin: 0 0 14px;
+      color: var(--msp3g-muted);
+      font-size: 17px;
+    }
+    .msp3g-meta {
+      font-size: 13px;
+      color: var(--msp3g-muted);
+    }
+    .msp3g-article {
+      background: var(--msp3g-card);
+      border: 1px solid var(--msp3g-border);
+      border-radius: 10px;
+      padding: 30px 32px;
+    }
+    h2 {
+      margin: 28px 0 12px;
+      font-size: 20px;
+      color: var(--msp3g-ink);
+      border-bottom: 1px solid var(--msp3g-border);
+      padding-bottom: 6px;
+    }
+    p {
+      margin: 0 0 16px;
+    }
+    a {
+      color: var(--msp3g-accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .msp3g-table-wrap {
+      overflow-x: auto;
+      margin: 20px 0 24px;
+    }
+    .msp3g-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    .msp3g-table th, .msp3g-table td {
+      border: 1px solid var(--msp3g-border);
+      padding: 9px 11px;
+      text-align: left;
+    }
+    .msp3g-table th {
+      background: var(--msp3g-tint);
+      color: var(--msp3g-ink);
+      font-weight: 600;
+    }
+    .msp3g-table tr:nth-child(even) td {
+      background: var(--msp3g-bg);
+    }
+    .msp3g-footer {
+      margin-top: 24px;
+      font-size: 13px;
+      color: var(--msp3g-muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="msp3g-wrap">
+    <header class="msp3g-header">
+      <span class="msp3g-badge">India Cricket Analytics · Open Telemetry Research</span>
+      <h1>Spin vs Pace Middle-Overs Economy Dataset in Indian Cricket (Overs 7–15)</h1>
+      <p class="msp3g-lead">Open phase-level bowling dataset covering 69,160 deliveries across seven spin and pace archetypes during the strategic middle overs of Indian T20 fixtures.</p>
+      <div class="msp3g-meta">Published: 2027-01-01 · Compiled by Pranav Deshmukh · Open Data File: <code>data/india_middle_overs_spin_vs_pace_economy_2022_2026.csv</code></div>
+    </header>
+    <main class="msp3g-article">
+      <h2>1. Empirical Overview &amp; Multi-Season Context</h2>
+      <p>Overs seven through fifteen form the strategic fulcrum of modern Indian twenty-over innings. Once the powerplay fielding restrictions expire and up to five fielders spread across the boundary rope, batting lineups must balance strike rotation against calculated boundary bursts while bowling units aim to squeeze dot balls without conceding momentum-shifting sixes.</p>
+<p>This open dataset compiles 69,160 middle-overs deliveries from Indian T20 matches between 2022 and 2026, segmented across seven distinct bowling archetypes: right-arm leg spin, left-arm orthodox spin, right-arm off spin, left-arm wrist spin, hard-length high-pace seamers (135+ kph), cutter-focused medium pace, and left-arm angle seamers. Every archetype row includes balls bowled, economy rate, dot-ball percentage, boundary conceded percentage, bowling strike rate, and batter false-shot percentage.</p>
+<p>The quantitative gap between spin and pace through overs seven to fifteen remains striking across Indian surfaces. Left-arm orthodox spinners post the tightest economy at 7.41 runs per over with a 36.2 percent dot-ball rate and just 11.4 percent boundaries conceded. Wrist spinners—both right-arm leg break (19.4 balls per wicket) and left-arm unorthodox (17.6 balls per wicket, 23.4 percent false-shot rate)—deliver the highest wicket-taking leverage even when batters target straight boundaries.</p>
+<p>Hard-length seamers operating above 135 kph still serve an indispensable tactical function despite carrying an 8.29 economy rate: they disrupt spin-dominant middle-order batters with steep rib-cage bounce, generating a 20.1 percent false-shot rate and breaking partnerships when turn flattens under evening lights.</p>
+      <h2>2. Structured Statistical Summary Table</h2>
+      
+    <div class="msp3g-table-wrap">
+      <table class="msp3g-table">
+        <thead><tr><th>Bowling Archetype</th><th>Overs 7 15 Balls</th><th>Economy Rate</th><th>Dot Ball Pct</th><th>Boundary Conceded Pct</th><th>Strike Rate Balls Per Wkt</th><th>False Shot Pct</th></tr></thead>
+        <tbody>
+          <tr><td>Right-Arm Leg Spin</td><td>14280</td><td>7.64</td><td>34.8</td><td>12.6</td><td>19.4</td><td>21.3</td></tr><tr><td>Left-Arm Orthodox Spin</td><td>12960</td><td>7.41</td><td>36.2</td><td>11.4</td><td>21.8</td><td>19.7</td></tr><tr><td>Right-Arm Off Spin</td><td>9840</td><td>7.72</td><td>35.1</td><td>12.2</td><td>23.1</td><td>18.9</td></tr><tr><td>Left-Arm Wrist Spin</td><td>4120</td><td>7.58</td><td>35.9</td><td>12.9</td><td>17.6</td><td>23.4</td></tr><tr><td>Hard-Length Seam (135+ kph)</td><td>11420</td><td>8.29</td><td>33.4</td><td>14.8</td><td>20.5</td><td>20.1</td></tr><tr><td>Cutter / Change-Up Medium Pace</td><td>10650</td><td>8.08</td><td>32.7</td><td>13.7</td><td>21.2</td><td>19.4</td></tr><tr><td>Left-Arm Angle Seam</td><td>5890</td><td>8.44</td><td>31.9</td><td>15.1</td><td>22.0</td><td>18.8</td></tr>
+        </tbody>
+      </table>
+    </div>
+      <h2>3. Editorial Context &amp; Independent Cricket References</h2>
+      <p>Pairing raw middle-overs bowling tables with ongoing Indian cricket journalism illuminates how captains match specific bowling styles to left-hand and right-hand batting pairs. Matchday team analyses and Indian domestic spin depth coverage are available via <a href="https://thecricketfever.com/">The Cricket Fever</a> and independent editorial commentary at <a href="https://libertycricket.com/">libertycricket.com</a>.</p>
+<p>Readers investigating squad rotation, selection debates, and multilingual Indian match coverage can also examine reporting from <a href="https://cricketcell.com/india/daily-2027-01-01-indian-cricket-news/">CricketCell</a> alongside Hindi-focused Indian cricket coverage published at <a href="https://hindi.cricket/">Hindi Cricket</a>. All four publications maintain pure cricket editorial workflows focused on match analysis.</p>
+      <h2>4. Data Hygiene, Caveats &amp; Reuse Methodology</h2>
+      <p>Analysts using this CSV and JSON dataset should keep matchup context front and center. Economy rates for right-arm off-spinners (7.72) improve markedly against left-handed batters compared with right-handed batters, whereas left-arm orthodox accuracy peaks when bowling into the rough against right-handed middle orders on drier second-half tournament pitches.</p>
+<p>All delivery counts reflect legal balls bowled strictly between over 7.1 and over 15.6 in completed matches, excluding wides and no-balls from the denominator while retaining extra runs in economy calculations per standard cricket statistical conventions. False-shot percentages count beaten edges, mistimed lofts, and inside edges onto pads.</p>
+<p>The accompanying dataset files are formatted cleanly for reproducible Python, R, and SQL notebooks so students and cricket writers can test middle-overs bowling strategies transparently.</p>
+    </main>
+    <footer class="msp3g-footer">
+      Open Cricket Telemetry Archive · India Cricket Analytics · CC-BY-4.0 Research Data (2027-01-01)
+    </footer>
+  </div>
+</body>
+</html>

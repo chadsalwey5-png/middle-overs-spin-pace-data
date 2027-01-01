@@ -1,0 +1,73 @@
+{
+  "dataset_id": "india_middle_overs_spin_vs_pace_economy_2022_2026",
+  "cluster_id": "IN-Cluster-3",
+  "region": "India",
+  "published_date": "2027-01-01",
+  "license": "CC-BY-4.0",
+  "row_count": 7,
+  "records": [
+    {
+      "bowling_archetype": "Right-Arm Leg Spin",
+      "overs_7_15_balls": 14280,
+      "economy_rate": 7.64,
+      "dot_ball_pct": 34.8,
+      "boundary_conceded_pct": 12.6,
+      "strike_rate_balls_per_wkt": 19.4,
+      "false_shot_pct": 21.3
+    },
+    {
+      "bowling_archetype": "Left-Arm Orthodox Spin",
+      "overs_7_15_balls": 12960,
+      "economy_rate": 7.41,
+      "dot_ball_pct": 36.2,
+      "boundary_conceded_pct": 11.4,
+      "strike_rate_balls_per_wkt": 21.8,
+      "false_shot_pct": 19.7
+    },
+    {
+      "bowling_archetype": "Right-Arm Off Spin",
+      "overs_7_15_balls": 9840,
+      "economy_rate": 7.72,
+      "dot_ball_pct": 35.1,
+      "boundary_conceded_pct": 12.2,
+      "strike_rate_balls_per_wkt": 23.1,
+      "false_shot_pct": 18.9
+    },
+    {
+      "bowling_archetype": "Left-Arm Wrist Spin",
+      "overs_7_15_balls": 4120,
+      "economy_rate": 7.58,
+      "dot_ball_pct": 35.9,
+      "boundary_conceded_pct": 12.9,
+      "strike_rate_balls_per_wkt": 17.6,
+      "false_shot_pct": 23.4
+    },
+    {
+      "bowling_archetype": "Hard-Length Seam (135+ kph)",
+      "overs_7_15_balls": 11420,
+      "economy_rate": 8.29,
+      "dot_ball_pct": 33.4,
+      "boundary_conceded_pct": 14.8,
+      "strike_rate_balls_per_wkt": 20.5,
+      "false_shot_pct": 20.1
+    },
+    {
+      "bowling_archetype": "Cutter / Change-Up Medium Pace",
+      "overs_7_15_balls": 10650,
+      "economy_rate": 8.08,
+      "dot_ball_pct": 32.7,
+      "boundary_conceded_pct": 13.7,
+      "strike_rate_balls_per_wkt": 21.2,
+      "false_shot_pct": 19.4
+    },
+    {
+      "bowling_archetype": "Left-Arm Angle Seam",
+      "overs_7_15_balls": 5890,
+      "economy_rate": 8.44,
+      "dot_ball_pct": 31.9,
+      "boundary_conceded_pct": 15.1,
+      "strike_rate_balls_per_wkt": 22.0,
+      "false_shot_pct": 18.8
+    }
+  ]
+}
